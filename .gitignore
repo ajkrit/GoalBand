@@ -1,0 +1,10 @@
+.venv/
+/cis6280-final-project
+/data
+runs/out/
+__pycache__/
+*.pyc
+*.npz
+*.mp4
+/stack
+.venv
